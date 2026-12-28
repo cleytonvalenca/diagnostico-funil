@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diagnóstico do Funil — CloudVision</title>
-<meta name="description" content="Diagnóstico gratuito do seu funil em 2 minutos. Seu problema não é anúncio. É o que vem depois do clique.">
+<title>Diagnóstico do seu Negócio — CloudVision</title>
+<meta name="description" content="Diagnóstico gratuito do seu negócio em 2 minutos. Seu problema não é anúncio. É o que vem depois do clique.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#05090f;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
@@ -97,9 +97,9 @@ function render(){
   if(step===-1){
     app.innerHTML = `<div class="screen active">
       <div class="kicker">Diagnóstico gratuito · @c.valenca</div>
-      <h1>Diagnóstico do seu <span class="cy">funil</span> em 2 minutos</h1>
+      <h1>Diagnóstico do seu <span class="cy">negócio</span> em 2 minutos</h1>
       <p>Seu problema não é anúncio. É o que vem <strong>depois do clique</strong>.</p>
-      <p>Responda 8 perguntas rápidas e descubra na hora onde sua empresa está perdendo venda — com análise prévia do seu Instagram e a nota de maturidade do seu funil.</p>
+      <p>Responda 8 perguntas rápidas e descubra na hora onde sua empresa está perdendo venda — com análise prévia do seu Instagram e a nota de maturidade do seu negócio.</p>
       <button class="btn" onclick="next()">Começar o diagnóstico</button>
       <p class="small">Sem compromisso. O diagnóstico completo eu te entrego pessoalmente no WhatsApp.</p>
     </div>`;
@@ -209,7 +209,7 @@ function renderResult(){
     <div class="kicker">Prévia do diagnóstico${primeiro?" · "+esc(primeiro):""}</div>
     <h2>Recebido${primeiro?", "+esc(primeiro):""}. Seu diagnóstico está sendo preparado.</h2>
     <div class="card">
-      <h3>Nota de maturidade do funil</h3>
+      <h3>Nota de maturidade do negócio</h3>
       <div class="nota">${diag.nota}<small>/10</small></div>
       <h3>Seu maior vazamento</h3>
       <p>${esc(diag.vazamento)}</p>
